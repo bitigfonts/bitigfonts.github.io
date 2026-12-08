@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://bitigfonts.github.io/</loc>
+    <xhtml:link rel="alternate" hreflang="kk" href="https://bitigfonts.github.io/kk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://bitigfonts.github.io/ru/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bitigfonts.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bitigfonts.github.io/"/>
+  </url>
+  <url>
+    <loc>https://bitigfonts.github.io/kk/</loc>
+    <xhtml:link rel="alternate" hreflang="kk" href="https://bitigfonts.github.io/kk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://bitigfonts.github.io/ru/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bitigfonts.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bitigfonts.github.io/"/>
+  </url>
+  <url>
+    <loc>https://bitigfonts.github.io/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="kk" href="https://bitigfonts.github.io/kk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://bitigfonts.github.io/ru/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bitigfonts.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bitigfonts.github.io/"/>
+  </url>
+  <url>
+    <loc>https://bitigfonts.github.io/en/</loc>
+    <xhtml:link rel="alternate" hreflang="kk" href="https://bitigfonts.github.io/kk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://bitigfonts.github.io/ru/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bitigfonts.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bitigfonts.github.io/"/>
+  </url>
+</urlset>

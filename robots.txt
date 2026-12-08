@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bitigfonts.github.io/sitemap.xml

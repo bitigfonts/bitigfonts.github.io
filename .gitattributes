@@ -1,0 +1,8 @@
+*.woff2 -text
+*.ttf -text
+*.zip -text
+*.png -text
+*.ico -text
+*.svg -text
+downloads/SHA256SUMS.txt -text
+licenses/OFL.txt -text
