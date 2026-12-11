@@ -8,13 +8,13 @@ Independent type foundry from Kazakhstan. Ancient roots. Modern type.
 
 Official website: https://bitigfonts.github.io/
 
-## Collection 1.0.0
+## Collection 1.1.0
 
 - Bitig Orkhon — 5 styles
 - Bitig Monument — 3 styles
 - Bitig UI — 3 styles
 
-226 Unicode characters per style. TTF and WOFF2 packages and SHA-256 checksums are in `downloads/`.
+504 Unicode characters per style; 351 languages supported according to Hyperglot. TTF and WOFF2 packages and SHA-256 checksums are in `downloads/`.
 
 ## Website
 
